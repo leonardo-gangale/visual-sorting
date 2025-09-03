@@ -1,0 +1,9 @@
+footer {
+    width: 100vw;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
